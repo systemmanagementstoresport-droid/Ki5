@@ -1,0 +1,37 @@
+package test_TestNG;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Test;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class TestEdge {
+    private WebDriver driver;
+
+    @BeforeTest
+	public void setUp() throws Exception {
+    	WebDriverManager.edgedriver().setup();
+        driver = new EdgeDriver();
+        driver.get("https://tuoitre.vn");
+	}
+    
+    @Test
+    public void testEdge() throws Exception{
+    	//nhan vao nut tim kiem
+    	WebElement searchButton = driver.findElement(By.xpath("//*[@id=\"admWrapsite\"]/div/div[2]/div/div[1]/div/div/div[2]/div[2]/div[1]/a[1]"));
+    	searchButton.click();
+    	//nhap vao Tien
+    	WebElement searchBox = driver.findElement(By.xpath("//*[@id='admWrapsite']/div/div[2]/div/div[1]/div/div/div[2]/div[2]/div[1]/input"));
+    	searchBox.sendKeys("Tiền");
+    	searchBox.sendKeys(Keys.ENTER);
+
+    }
+    
+
+}

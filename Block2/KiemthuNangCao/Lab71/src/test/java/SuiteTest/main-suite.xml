@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="main-suite" parallel="false">
+    <test name="main-suite-test1">
+        <parameter name="param" value="defaultValue"/>
+        <classes>
+            <class name="Bai1.Lab71.testclass" />
+            <class name="Bai1.Lab71.testclass1" />
+        </classes>
+    </test>
+</suite>

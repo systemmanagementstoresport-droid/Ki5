@@ -1,0 +1,11 @@
+INDEX VERSION 1.134
+D:\Ki5\Block2\BAoveJava4\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2347571218.index
+\PS32722_phuongnam_lab1\src\main\java
+D:\Ki5\Block2\BAoveJava4\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1999261494.index
+\PS32722_phuongnam_lab1\src\main\java
+D:\Ki5\Block2\BAoveJava4\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\4069990117.index
+\Lab5java4spring2024\src\main\java
+D:\Ki5\Block2\BAoveJava4\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1143344243.index
+\test\src\main\java
+D:\Ki5\Block2\BAoveJava4\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2815444261.index
+\test\src\main\java

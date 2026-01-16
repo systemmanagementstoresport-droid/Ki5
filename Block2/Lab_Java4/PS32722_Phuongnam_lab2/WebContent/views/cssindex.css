@@ -1,0 +1,28 @@
+/* stylesb2.css */
+
+/* Thiết lập font chữ và màu chữ cho phần tiêu đề và đường link */
+.design {
+    font-family: Arial, sans-serif;
+    color: #333; /* Màu chữ đen */
+}
+
+.design a {
+    text-decoration: none;
+    color: #007bff;
+    margin-right: 10px; /* Thêm khoảng cách 10px giữa các đường link */
+}
+
+.design a:hover {
+    color:red; /* Màu chữ xanh lam sáng hơn khi di chuột qua */
+}
+
+/* Thiết lập khoảng cách giữa các phần tử */
+hr {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Căn giữa phần nội dung */
+body {
+    text-align: center;
+}

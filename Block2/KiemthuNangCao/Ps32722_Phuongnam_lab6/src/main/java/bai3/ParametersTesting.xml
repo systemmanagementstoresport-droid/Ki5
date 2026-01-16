@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Parameters Testing test suite">
+
+    <test name="Parameters Testing lab6 suite">
+        <test name="Parameters Testing">
+        <parameter name="BrowserName" value="chrome"/> 
+        <parameter name="UserName" value="demo"/>
+        <parameter name="Passcode" value="Password"/>
+        <classes>
+            <class name="bai3.ParametersTesting" />
+        </classes>
+    </test>
+    </test>
+
+</suite>

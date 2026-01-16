@@ -1,0 +1,7 @@
+package Bai3_Lab4;
+
+import junit.framework.TestCase;
+
+public class VatCalculatorTest extends TestCase {
+
+}

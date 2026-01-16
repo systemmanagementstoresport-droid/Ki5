@@ -1,0 +1,57 @@
+package Bai1;
+
+import java.util.concurrent.TimeUnit;import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.AfterTest;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class FirstTest {
+	WebDriver driver;
+	String url ="https://siu.edu.vn/wp-admin";
+	String User_Name = "PS32722";
+	String PASSWORD="vuphuongnam020904";
+  @Test(priority = 1)
+  public void launchWebsite() throws Exception{
+	  try {
+		driver.get(url);
+		driver.manage().window().maximize();
+	} catch (Exception e) {
+		// TODO: handle exception
+	}
+  }
+  
+  @Test(priority = 2)
+  public void FilloginDetail() throws Exception{
+	  try {
+	WebElement username = driver.findElement(By.name("log"));
+	username.sendKeys(User_Name);
+	WebElement password = driver.findElement(By.name("pwd"));
+	username.sendKeys(PASSWORD);
+	Thread.sleep(1000);
+	} catch (Exception e) {
+		// TODO: handle exception
+	}
+  }
+  
+  @BeforeClass
+  public void suitesetup() {
+	  WebDriverManager.chromedriver().setup();
+	  try {
+		driver = new ChromeDriver();
+		driver.manage().timeouts().implicitlyWait(5,TimeUnit.SECONDS);
+	} catch (Exception e) {
+		// TODO: handle exception
+	}
+	  
+  }
+  
+  @AfterTest
+  public void afterclass() {
+	  
+  }
+}

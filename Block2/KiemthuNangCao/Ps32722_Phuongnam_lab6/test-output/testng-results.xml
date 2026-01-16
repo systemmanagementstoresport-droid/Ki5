@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-04-05T09:57:57 ICT" name="Default suite" finished-at="2024-04-05T09:57:57 ICT" duration-ms="62">
+    <groups>
+    </groups>
+    <test started-at="2024-04-05T09:57:57 ICT" name="Default test" finished-at="2024-04-05T09:57:57 ICT" duration-ms="62">
+      <class name="bai3.testNGPriorityExample">
+        <test-method signature="registerAccount()[pri:0, instance:bai3.testNGPriorityExample@1a451d4d]" started-at="2024-04-05T09:57:57 ICT" name="registerAccount" finished-at="2024-04-05T09:57:57 ICT" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerAccount -->
+        <test-method signature="login()[pri:1, instance:bai3.testNGPriorityExample@1a451d4d]" started-at="2024-04-05T09:57:57 ICT" name="login" finished-at="2024-04-05T09:57:57 ICT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="sendEmail()[pri:2, instance:bai3.testNGPriorityExample@1a451d4d]" started-at="2024-04-05T09:57:57 ICT" name="sendEmail" finished-at="2024-04-05T09:57:57 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sendEmail -->
+      </class> <!-- bai3.testNGPriorityExample -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

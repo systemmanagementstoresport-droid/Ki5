@@ -1,0 +1,41 @@
+package Bai1;
+
+import java.util.concurrent.TimeUnit;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.AfterTest;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class FirstTest {
+	WebDriver driver;
+	String url ="https://siu.edu.vn/wp-admin";
+  @Test
+  public void launchWebsite() throws Exception{
+	  try {
+		driver.get(url);
+		driver.manage().window().maximize();
+	} catch (Exception e) {
+		// TODO: handle exception
+	}
+  }
+  @BeforeClass
+  public void suitesetup() {
+	  WebDriverManager.chromedriver().setup();
+	  try {
+		driver = new ChromeDriver();
+		driver.manage().timeouts().implicitlyWait(5,TimeUnit.SECONDS);
+	} catch (Exception e) {
+		// TODO: handle exception
+	}
+	  
+  }
+  
+  @AfterTest
+  public void afterclass() {
+	  
+  }
+}

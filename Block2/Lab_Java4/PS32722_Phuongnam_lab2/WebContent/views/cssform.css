@@ -1,0 +1,58 @@
+/* cssform.css */
+
+/* Thiết lập font chung cho trang */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Style cho form */
+.desfm {
+    width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px green(0, 0, 0, 0.1);
+}
+
+/* Style cho input và textarea */
+.desfm input[type="text"],
+.desfm input[type="password"],
+.desfm textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+/* Style cho nút và link */
+.desfm button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.desfm a {
+    color: #007bff;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* Style cho checkbox và radio button */
+.desfm input[type="checkbox"],
+.desfm input[type="radio"] {
+    margin-right: 5px;
+}
+
+/* Style cho tiêu đề và nội dung */
+.desfm hr {
+    border: 0.5px solid #ccc;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}

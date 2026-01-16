@@ -1,0 +1,38 @@
+/* CSS cho phần tử input */
+input {
+    margin-bottom: 10px;
+    padding: 5px;
+    width: 200px;
+    border: 1px solid #ccc;
+    
+}		
+
+/* CSS cho nút button */
+button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* CSS cho nút button khi rê chuột qua */
+button:hover {
+    background-color: yellow;
+}
+
+/* CSS cho tiêu đề */
+h3 {
+    margin-top: 20px;
+    color: #007bff;
+	text-align: center;    
+}
+.fmdesign {
+    width: 300px; /* Điều chỉnh độ rộng của form nếu cần */
+    margin: 0 auto; /* Đặt margin auto ở cả hai bên để căn giữa theo chiều ngang */
+    text-align: center; /* Căn nội dung bên trong form theo chiều ngang */
+    
+}
+

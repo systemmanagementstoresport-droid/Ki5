@@ -1,0 +1,9 @@
+INDEX VERSION 1.134
+D:\Ki5\Block2\asm\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1358096058.index
+\Asm-Java4\src\main\java
+D:\Ki5\Block2\asm\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1078345444.index
+\Asm-Java4\src\main\java
+D:\Ki5\Block2\asm\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\317834363.index
+\Asm-Java4\src\main\java
+D:\Ki5\Block2\asm\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\209646792.index
+\Asm-Java4\src\main\java

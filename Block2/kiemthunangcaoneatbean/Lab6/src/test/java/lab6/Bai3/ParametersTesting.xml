@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="com.mycompany_Lab6_jar_1.0-SNAPSHOT">
+
+    <test name="Parameters Testing lab6 suite">
+        <test name="Parameters Testing">
+        <parameter name="BrowserName" value="chrome"/> 
+        <parameter name="UserName" value="demo"/>
+        <parameter name="Passcode" value="Password"/>
+        <classes>
+            <class name="lab6.ParametersTesting" />
+        </classes>
+    </test>
+    </test>
+
+</suite>

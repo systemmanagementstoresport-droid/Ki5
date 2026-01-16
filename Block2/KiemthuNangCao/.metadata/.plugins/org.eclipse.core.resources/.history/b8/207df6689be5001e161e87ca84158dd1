@@ -1,0 +1,16 @@
+package Bai3_Lab4;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import junit.framework.TestCase;
+
+public class VatCalculatorTest extends TestCase {
+@Test
+public void testgetonAmount() {
+	VatCalculator calc = new VatCalculator();
+	double excepted = 10;
+	Assert.assertEquals(calc.getVatOnAmount(100),excepted);
+	Assert.assertNotEquals(calc.getVatOnAmount(120), excepted);
+}
+}

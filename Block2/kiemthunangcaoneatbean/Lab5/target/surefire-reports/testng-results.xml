@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-04-02T11:00:47 ICT" name="Surefire suite" finished-at="2024-04-02T11:00:48 ICT" duration-ms="41">
+    <groups>
+      <group name="SmokeTest">
+        <method signature="Bai3.testCase3()[pri:0, instance:Bai1.Lab5.Bai3@77e4c80f]" name="testCase3" class="Bai1.Lab5.Bai3"/>
+      </group> <!-- SmokeTest -->
+      <group name="Regression">
+        <method signature="Bai3.testCase1()[pri:0, instance:Bai1.Lab5.Bai3@77e4c80f]" name="testCase1" class="Bai1.Lab5.Bai3"/>
+        <method signature="Bai3.testCase2()[pri:0, instance:Bai1.Lab5.Bai3@77e4c80f]" name="testCase2" class="Bai1.Lab5.Bai3"/>
+        <method signature="Bai3.testCase4()[pri:0, instance:Bai1.Lab5.Bai3@77e4c80f]" name="testCase4" class="Bai1.Lab5.Bai3"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2024-04-02T11:00:47 ICT" name="Surefire test" finished-at="2024-04-02T11:00:48 ICT" duration-ms="41">
+      <class name="Bai1.Lab5.Bai3">
+        <test-method signature="testCase1()[pri:0, instance:Bai1.Lab5.Bai3@77e4c80f]" started-at="2024-04-02T11:00:48 ICT" name="testCase1" finished-at="2024-04-02T11:00:48 ICT" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase1 -->
+        <test-method signature="testCase2()[pri:0, instance:Bai1.Lab5.Bai3@77e4c80f]" started-at="2024-04-02T11:00:48 ICT" name="testCase2" finished-at="2024-04-02T11:00:48 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase2 -->
+        <test-method signature="testCase4()[pri:0, instance:Bai1.Lab5.Bai3@77e4c80f]" started-at="2024-04-02T11:00:48 ICT" name="testCase4" finished-at="2024-04-02T11:00:48 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase4 -->
+        <test-method signature="testCase3()[pri:0, instance:Bai1.Lab5.Bai3@77e4c80f]" started-at="2024-04-02T11:00:48 ICT" name="testCase3" finished-at="2024-04-02T11:00:48 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase3 -->
+      </class> <!-- Bai1.Lab5.Bai3 -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

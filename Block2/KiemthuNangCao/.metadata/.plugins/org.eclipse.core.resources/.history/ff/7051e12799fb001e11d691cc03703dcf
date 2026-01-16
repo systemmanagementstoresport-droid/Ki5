@@ -1,0 +1,29 @@
+package Bai2;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Test;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class SecondTest {
+	WebDriver driver;
+  @BeforeTest
+  public void TestSetup() {
+	  WebDriverManager.edgedriver().setup();
+	  driver = new EdgeDriver();
+	  driver.get("https://www.mns.com");
+  }
+  @Test
+  public void testEdge() {
+	  WebElement searchBox = driver.findElement(By.xpath("//*[@id=\"kw\"]"));
+  	searchBox.sendKeys("Việt Nam");
+  	WebElement searchBox1 = driver.findElement(By.xpath("//*[@id=\"kw\"]"));
+  	searchBox.sendKeys(Keys.ENTER);
+	  
+  }
+}

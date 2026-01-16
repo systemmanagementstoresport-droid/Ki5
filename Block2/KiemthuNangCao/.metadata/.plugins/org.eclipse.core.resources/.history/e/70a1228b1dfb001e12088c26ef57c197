@@ -1,0 +1,9 @@
+package Bai1;
+
+import org.testng.annotations.Test;
+
+public class Baithi {
+  @Test
+  public void f() {
+  }
+}

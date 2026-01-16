@@ -1,0 +1,6 @@
+INDEX VERSION 1.4+D:\Ki5\Block2\BAoveJava4\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3181025583.index
+1063563400.index
+105018572.index
+2012357132.index
+3674790415.index

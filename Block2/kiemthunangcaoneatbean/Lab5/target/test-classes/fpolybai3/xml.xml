@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<suite name = "Sample suite">
+    <test name="testing">
+        <groups>
+            <run>
+                <include name = "Regression" />
+            </run>
+        </groups>
+        <classes>
+            <class name="fpolybai3.Bai3" />
+        </classes>
+    </test>
+
+</suite>

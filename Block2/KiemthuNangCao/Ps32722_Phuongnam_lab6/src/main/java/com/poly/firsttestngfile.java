@@ -1,0 +1,35 @@
+package com.poly;
+
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.Assert;
+import org.testng.annotations.AfterTest;
+import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Test;
+import io.github.bonigarcia.wdm.WebDriverManager;
+import org.openqa.selenium.edge.EdgeDriver;
+public class firsttestngfile {
+	WebDriver driver;
+	
+@BeforeTest
+public void launchBroweser(){
+	WebDriverManager.edgedriver().setup();
+	driver = new EdgeDriver();
+	String url = "https://www.tiktok.com/";
+	driver.manage().window().maximize();
+	driver.get(url);
+           
+}
+  @Test
+  public void lmstest() {
+	  String expectedTitle = "TikTok - Make Your Day";
+      String atualTitle = driver.getTitle();
+      Assert.assertEquals(atualTitle, expectedTitle);
+  }
+
+@AfterTest
+public void terminateBrower(){
+    driver.close();
+}
+}

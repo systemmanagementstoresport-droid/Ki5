@@ -1,0 +1,15 @@
+INDEX VERSION 1.134
+D:\Ki5\Block2\ASM2KT\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1338317256.index
+\BaoveAsm\src\main\java
+D:\Ki5\Block2\ASM2KT\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1038683603.index
+\Lab6java41spring2023\src
+D:\Ki5\Block2\ASM2KT\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3074604886.index
+\BaoveAsm\src\main\java
+D:\Ki5\Block2\ASM2KT\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\4069990117.index
+\Lab5java4spring2024\src\main\java
+D:\Ki5\Block2\ASM2KT\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2347571218.index
+\PS32722_phuongnam_lab1\src\main\java
+D:\Ki5\Block2\ASM2KT\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1631549267.index
+\Lab6java41spring2023\src
+D:\Ki5\Block2\ASM2KT\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1999261494.index
+\PS32722_phuongnam_lab1\src\main\java
